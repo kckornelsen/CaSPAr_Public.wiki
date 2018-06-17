@@ -29,17 +29,16 @@ CaPA_coarse                                | CaPA_fine
 [[images/test_capacoarse_domain_ECCC.png]] |  [[images/test_capafine_domain_ECCC.png]]
 
 
-The details of the archived products are given in the table below. Please be aware that these specifications are subject to changes. The presented details are valid between June 2017 and December 2017.
+The details of the archived products are given in the table below. Please be aware that these specifications are subject to changes. The presented details are valid between June 2017 and June 2018.
 
-   | Product | Archived since | Forecasted time steps [h]  | Issues | Ensemble size | Number of variables | Resolution | Memory [GB/month] |
-   | :------ | :------------- | :------------------------- | :----- | ------------: | ------------------: | ---------: | ----------------: |
-   | GEPS        | 2017-05-23 | 1,2,..., 72, 96,..., 384   | 2/day  | 21            | 55                  | ~50.0km    | 4662              |
-   | GDPS        | 2017-05-22 | 1,2,..., 144, 147,..., 240 | 2/day  | 1             | 55                  | ~25.0km    | 426               | 
-   | REPS        | 2017-05-23 | 1,2,..., 72                | 2/day  | 21            | 52                  | ~15.0km    | 1638              |
-   | RDPS        | 2017-05-22 | 1,2,..., 84                | 4/day  | 1             | 55                  | ~10.0km    | 684               | 
-   | HRDPS       | 2017-05-22 | 1,2,..., 48                | 4/day  | 1             | 50                  | ~2.5km     | 840               |
-   | CaLDAS      | 2017-05-22 | N/A                    | 8/day  | 25            | 14                  | ~2.5km     | 281               | 
-   | CaPA_coarse | 2012-09-17 | N/A                    | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
-   | CaPA_fine   | 2017-02-04 | N/A                    | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
+   | Product | Archived since | Archived until | Forecasted time steps [h]  | Issues | Ensemble size | Number of variables | Resolution | Memory [GB/month] |
+   | :------ | :------------- | :------------- | :------------------------- | :----- | ------------: | ------------------: | ---------: | ----------------: |
+   | GEPS        | 2017-05-23 | today | 1,2,..., 72, 96,..., 384   | 2/day  | 21            | 55                  | ~50.0km    | 4662              |
+   | GDPS        | 2017-05-22 | today | 1,2,..., 144, 147,..., 240 | 2/day  | 1             | 55                  | ~25.0km    | 426               | 
+   | REPS        | 2017-05-23 | today | 1,2,..., 72                | 2/day  | 21            | 52                  | ~15.0km    | 1638              |
+   | RDPS        | 2015-01-01 | today | 1,2,..., 84                | 4/day  | 1             | 55                  | ~10.0km    | 684               | 
+   | HRDPS       | 2017-05-22 | today | 1,2,..., 48                | 4/day  | 1             | 50                  | ~2.5km     | 840               |
+   | CaLDAS      | 2017-05-22 | today | N/A                    | 8/day  | 25            | 14                  | ~2.5km     | 281               | 
+   | CaPA_coarse | 2012-09-17 | today | N/A                    | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
+   | CaPA_fine       | 2018-03-03 | today | N/A                    | 4/day  | 1             | 2                   | ~2.5km     | 2                 |  
    
-
