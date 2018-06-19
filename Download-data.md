@@ -2,6 +2,7 @@ These are the steps to download data:
 
 1. [Create an account](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data#create-an-account)
 2. [Identify product of interest](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data#identify-product-of-interest)
+3. [Check the Catalogue](https://github.com/kckornelsen/CaSPAr_Public/wiki/)
 3. [Submit request](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data#submit-request)
 
 The details can be found below. If you face any problems please contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a>.
@@ -68,7 +69,7 @@ If you can't find your product of interest in the list, don't hesitate to <a hre
 
 All of the CaSPAr data products are unique and have different time periods available, different variables, heights etc. If you request some data or a time period that is unavailable you will receive an error in the data submission tool. It is therefore highly recommended that you first check on the availability of the data. 
 
-On CaSPAr main page click on <a href=https://caspar-data.ca/portal/apps/webappviewer/index.html?id=8d0151d3b10a4198a02452c56fe15a74>Catalogue</a> and select the information icon.
+On CaSPAr main page click on [Catalogue](href=https://caspar-data.ca/portal/apps/webappviewer/index.html?id=8d0151d3b10a4198a02452c56fe15a74>Catalogue) and select the information icon.
 
 Select the product you are interested in and click __Execute__. The __Output__ tab will contains meta-data indicating what is available and what time period it is available for. 
 
