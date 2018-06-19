@@ -1,5 +1,4 @@
 <p align="center">
-    <img src="images/CaSPAr_Logo.png" height="60" alt="CaSPAr logo" hspace="5">
     <img src="images/logos/UW_logo_colored.png" height="60" alt="UW logo" hspace="5">
     <img src="images/logos/McMaster_logo_colored.png" height="50" alt="McMaster logo" hspace="5">
     <img src="images/logos/Laval_logo_colored.png" height="40" alt="Laval logo" hspace="5"> 
