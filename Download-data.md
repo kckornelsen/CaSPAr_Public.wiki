@@ -1,8 +1,8 @@
 These are the steps to download data:
 
-1. Create an account
-2. Identify product of interest
-3. Submit request
+1. [Create an account](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data#create-an-account)
+2. [Identify product of interest](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data#identify-product-of-interest)
+3. [Submit request](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data#submit-request)
 
 The details can be found below. If you face any problems please contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a>.
 
