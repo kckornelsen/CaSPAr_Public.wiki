@@ -1,15 +1,68 @@
 These are the steps to download data:
 
-1. Create an account
-2. Identify product of interest
-3. Submit request
+1. [Create an account](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data#create-an-account)
+2. [Identify product of interest](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data#identify-product-of-interest)
+3. [Submit request](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data#submit-request)
 
 The details can be found below. If you face any problems please contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a>.
 
 ## Create an account
 
+Before you can request CaSPAr data, you need to get registered. Go to the CaSPAr webpage <a href=caspar-data.ca>caspar-data.ca</a> and click the REGISTRATION link you can find in the top of the webpage.
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/kckornelsen/CaSPAr_Public/wiki/images/download/1_caspar-data_webpage.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+Then scroll down and read the licences. You automatically agree to those licence statements when you submit requests. The next step is to get registered for Globus. Globus is the system we use to make the data download more efficient. If you already have a Globus ID you can directly proceed.
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/kckornelsen/CaSPAr_Public/wiki/images/register/2_register_at_globus.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+Then continue scrolling to the end to create your CaSPAr profile. Click the button most to the right in the bottom (the black person with the small "+").
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/kckornelsen/CaSPAr_Public/wiki/images/register/3_create_CaSPAr_profile.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+Then you have to fill in all the requested information such as your preferred username, your first and last name, a password...
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/kckornelsen/CaSPAr_Public/wiki/images/register/4_username_name_pwd.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+... your email address, the Globus ID, your area of interest, ...
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/kckornelsen/CaSPAr_Public/wiki/images/register/5_email_globusID.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+... and a short description of how you intent to use the data you will potentially request. 
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/kckornelsen/CaSPAr_Public/wiki/images/register/6_aim_usage.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+Then you can click the `Execute` button. It will be checked if your email address and your Globus ID are valid and if your username is already in use. If all is fine, you will receive an email in your inbox that your profile was created successfully. 
 
 ## Identify product of interest
+
+A full list of products currently available in CaSPAr can be found [here](https://github.com/kckornelsen/CaSPAr_Public/wiki/Products) in this Wiki. You can find there the coverage of all the products, since when this product is archived, the resolution of the products, and the forecast horizons.
+
+If you can't find your product of interest in the list, don't hesitate to <a href="mailto:caspar.data@uwaterloo.ca">contact</a> us. The more people request a new product the more likely it is that it will be added in future.
 
 
 ## Submit request
@@ -105,4 +158,3 @@ You will receive an email with a Globus link once your request is processed.
 </figure>
 
 The processing time depends on the load of the backend and the complexity of your request. If you haven't heard back 24h after you submitted your request, you may want to contact the <a href="mailto:caspar.data@uwaterloo.ca">CaSPAr support</a> specifying your request ID.
-

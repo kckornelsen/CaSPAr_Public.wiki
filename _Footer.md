@@ -9,5 +9,5 @@
     <img src="images/logos/UFZ_logo.png" height="60" alt="UFZ logo" hspace="5"> 
     <img src="images/logos/FloodNet_logo.png" height="60" alt="FloodNet logo" hspace="5"> 
     <br>
-     &copy; 2017 - Canadian Surface Prediction Archive - caspar-data@uwaterloo.ca
+     &copy; 2017-2018 - Canadian Surface Prediction Archive - caspar.data@uwaterloo.ca
 </p>
