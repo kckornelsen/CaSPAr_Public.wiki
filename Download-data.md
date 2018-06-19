@@ -60,6 +60,8 @@ Then you can click the `Execute` button. It will be checked if your email addres
 
 ## Identify product of interest
 
+A full list of products currently available in CaSPAr can be found [here](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) in this Wiki.
+
 
 ## Submit request
 
