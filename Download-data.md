@@ -60,7 +60,9 @@ Then you can click the `Execute` button. It will be checked if your email addres
 
 ## Identify product of interest
 
-A full list of products currently available in CaSPAr can be found [here](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) in this Wiki.
+A full list of products currently available in CaSPAr can be found [here](https://github.com/kckornelsen/CaSPAr_Public/wiki/Products) in this Wiki. You can find there the coverage of all the products, since when this product is archived, the resolution of the products, and the forecast horizons.
+
+If you can't find your product of interest in the list, don't hesitate to <a href="mailto:caspar.data@uwaterloo.ca">contact</a> us. The more people request a new product the more likely it is that it will be added in future.
 
 
 ## Submit request
