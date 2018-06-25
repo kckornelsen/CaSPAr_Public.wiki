@@ -5,7 +5,7 @@
     <img src="images/logos/ECCC_logo.png" height="40" alt="ECCC logo" hspace="5">
     <img src="images/logos/Nserc_logo.png" height="40" alt="NSERC logo" hspace="5"> 
     <img src="images/logos/ComputeCanada_logo.png" height="60" alt="ComputeCanada logo" hspace="5">
-    <img src="images/logos/Esri_logo_colored.png" height="30" alt="Esri logo" hspace="5"> 
+    <img src="images/logos/Esri_Canada_logo.png" height="30" alt="Esri logo" hspace="5"> 
     <img src="images/logos/UFZ_logo.png" height="60" alt="UFZ logo" hspace="5"> 
     <img src="images/logos/FloodNet_logo.png" height="60" alt="FloodNet logo" hspace="5"> 
     <br>
