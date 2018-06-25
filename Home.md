@@ -5,3 +5,7 @@ This documentation is designed to be a living technical document with relation t
 
 We encourage all users to fork and share their codes.
 
+Helpful pages:
+* [How to get started and download your first data](https://github.com/kckornelsen/CaSPAr_Public/wiki/Download-data)
+* [Available products](https://github.com/kckornelsen/CaSPAr_Public/wiki/Products)
+* [Pre- and Postprocessing scripts](https://github.com/kckornelsen/CaSPAr_Public/tree/master/utility_scripts)
