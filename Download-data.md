@@ -17,7 +17,7 @@ Before you can request CaSPAr data, you need to get registered. Go to the CaSPAr
     </p>
 </figure>
 
-Then scroll down and read the licences. You automatically agree to those licence statements when you submit requests. The next step is to get registered for Globus. Globus is the system we use to make the data download more efficient. If you already have a Globus ID you can directly proceed.
+Then scroll down and read the licences. You automatically agree to those licence statements when you submit requests. The next step is to get registered for Globus. 
 
 <figure>
     <p align="center">
@@ -25,7 +25,25 @@ Then scroll down and read the licences. You automatically agree to those licence
     </p>
 </figure>
 
-Then continue scrolling to the end to create your CaSPAr profile. Click the button most to the right in the bottom (the black person with the small "+").
+Globus is the system we use to make the data download more efficient. If you already have a Globus ID you can directly proceed to the next step. CaSPAr and your Globus ID need to be connected otherwise we won't be able to share the processed data with you. If you don't have a Globus ID yet, you can register [here](https://www.globusid.org/create) using a personal ID ...
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/kckornelsen/CaSPAr_Public/wiki/images/register/2a_register_at_globus_personal_ID.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+... or you can use this [here](https://auth.globus.org/p/login?redirect_uri=%2Fv2%2Foauth2%2Fauthorize%3Fclient_id%3D89ba3e72-768f-4ddb-952d-e0bb7305e2c7%26scope%3Durn%253Aglobus%253Aauth%253Ascope%253Aauth.globus.org%253Aview_identities%2520urn%253Aglobus%253Aauth%253Ascope%253Anexus.api.globus.org%253Agroups%2520urn%253Aglobus%253Aauth%253Ascope%253Atransfer.api.globus.org%253Aall%26response_type%3Dtoken%26redirect_uri%3Dhttps%253A%252F%252Fapp.globus.org%252Flogin%26redirect_name%3DGlobus%2520Web%2520App%26state%3Dl7gwm2syukq&response_type=token&client_id=89ba3e72-768f-4ddb-952d-e0bb7305e2c7&scope=urn%3Aglobus%3Aauth%3Ascope%3Aauth.globus.org%3Aview_identities+urn%3Aglobus%3Aauth%3Ascope%3Anexus.api.globus.org%3Agroups+urn%3Aglobus%3Aauth%3Ascope%3Atransfer.api.globus.org%3Aall&redirect_name=Globus+Web+App) to use an institutional ID (e.g., ComputeCanada), your ORCiD iD or your Google account to register. 
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/kckornelsen/CaSPAr_Public/wiki/images/register/2b_register_at_globus_institutional_ID.png" width="70%" height="70%" />
+    </p>
+</figure>
+
+After that you will need to download and install the app Globus Connect Personal on your machine. You can find the installation package [here](https://www.globus.org/globus-connect-personal).
+
+Go back to the CaSPAr [registration page](https://caspar-data.ca/portal/apps/Cascade/index.html?appid=33b8244932fd4d97bf51a193564bcbd6). Then continue scrolling to the end to create your CaSPAr profile. Click the button most to the right in the bottom (the black person with the small "+").
 
 <figure>
     <p align="center">
@@ -41,7 +59,7 @@ Then you have to fill in all the requested information such as your preferred us
     </p>
 </figure>
 
-... your email address, the Globus ID, your area of interest, ...
+... your email address, **your** Globus ID (from the steps above), your area of interest, ...
 
 <figure>
     <p align="center">
