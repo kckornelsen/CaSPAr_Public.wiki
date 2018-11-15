@@ -171,7 +171,7 @@ Then you have to select the issues you are interested in. Please note that all t
     </p>
 </figure>
 
-Last, you click the execute button. The processing might take a while depending on the complexity of your request. Your request is checked regarding feasibility. You are only allowed to submit requests of up to 1TB. If the request is feasible you will see a summary string of your request.
+Last, you click the execute button. The processing might take a while depending on the complexity of your request. Your request is checked regarding feasibility. You are only allowed to submit requests of up to 1TB. If the request is feasible you will see a summary string of your request. It will also get emailed to you.
 
 <figure>
     <p align="center">
