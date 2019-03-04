@@ -9,7 +9,7 @@ The details can be found below. If you face any problems please contact the <a h
 
 ## Create an account
 
-Before you can request CaSPAr data, you need to get registered. Go to the CaSPAr webpage [caspar-data.ca](www.caspar-data.ca) and click the `REGISTER` link you can find in the top of the webpage.
+Before you can request CaSPAr data, you need to get registered. Go to the [CaSPAr webpage](https://caspar-data.ca) and click the `REGISTER` link you can find in the top of the webpage.
 
 <figure>
     <p align="center">
