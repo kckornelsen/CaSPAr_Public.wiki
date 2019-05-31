@@ -27,9 +27,9 @@ HRDPS                                 | CaLDAS
 :-----------------------------------: | :-----------------------------------:
 [[images/test_hrdps_domain_ECCC.png]] | [[images/test_caldas_domain_ECCC.png]]
 
-8. Canadian Precipitation Analysis- coarse resolution (CaPA_coarse; archived since 09/2012; <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_rdpa.pdf" download="technote_capa_rdpa.pdf">docu</a>)
-9. Canadian Precipitation Analysis- fine resolution experimental (CaPA_fine_exp; archived June 1, 2017 to March 2, 2018)
-10. Canadian Precipitation Analysis- fine resolution operational (CaPA_fine; archived since March 3, 2018; <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="technote_capa_hrdpa.pdf">docu</a>)
+8. Canadian Precipitation Analysis- coarse resolution (CaPA_coarse (a.k.a. CaPA-RDPA); archived since 09/2012; <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_rdpa.pdf" download="technote_capa_rdpa.pdf">docu</a>)
+9. Canadian Precipitation Analysis- fine resolution experimental (CaPA_fine_exp (a.k.a. CaPA-HRDPA); archived June 1, 2017 to March 2, 2018)
+10. Canadian Precipitation Analysis- fine resolution operational (CaPA_fine (a.k.a. CaPA-HRDPA); archived since March 3, 2018; <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="technote_capa_hrdpa.pdf">docu</a>)
 
 CaPA_coarse                                | CaPA_fine_exp / CaPA_fine
 :----------------------------------------: | :-----------------------------------:
@@ -47,7 +47,7 @@ The details of the archived products are given in the table below. Please be awa
    | RDRS        | | 2010-01-01 | 2014-12-31 | 1,2,..., 24           | 1/day  | 1             | 12                  | ~15.0km    | 5               | 
    | HRDPS       | | 2017-05-22 | today | 1,2,..., 48                | 4/day  | 1             | 50                  | ~2.5km     | 840               |
    | CaLDAS      | | 2017-05-22 | today | N/A                        | 8/day  | 25            | 14                  | ~2.5km     | 281               | 
-   | CaPA_coarse | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_rdpa.pdf" download="technote_capa_rdpa.pdf">pdf</a> | 2012-09-17 | today | N/A                        | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
-   | CaPA_fine_exp | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="technote_capa_hrdpa.pdf">pdf</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
-   | CaPA_fine     | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="h">pdf</a>  | 2018-03-03 | today | N/A                    | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
+   | CaPA_coarse<br>CaPA-RDPA | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_rdpa.pdf" download="technote_capa_rdpa.pdf">pdf</a> | 2012-09-17 | today | N/A                        | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
+   | CaPA_fine_exp<br>CaPA-HRDPA | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="technote_capa_hrdpa.pdf">pdf</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
+   | CaPA_fine<br>CaPA-HRDPA     | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="h">pdf</a>  | 2018-03-03 | today | N/A                    | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
    
