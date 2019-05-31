@@ -39,7 +39,7 @@ CaPA_coarse                                | CaPA_fine_exp / CaPA_fine
 The details of the archived products are given in the table below. Please be aware that these specifications are subject to changes. The presented details are valid between June 2017 and December 2017.
 
    | Product | Docu | Archived since | Archived until | Forecasted time steps [h]  | Issues | Ensemble size | Number of variables | Resolution | Memory [GB/month] |
-   | :------ | :------------- | :------------- | :------------------------- | :----- | ------------: | ------------------: | ---------: | ----------------: |
+   | :------ | :--- | :------------- | :------------- | :------------------------- | :----- | ------------: | ------------------: | ---------: | ----------------: |
    | GEPS        | | 2017-05-23 | today | 1,2,..., 72, 96,..., 384   | 2/day  | 21            | 55                  | ~50.0km    | 4662              |
    | GDPS        | | 2017-05-22 | today | 1,2,..., 144, 147,..., 240 | 2/day  | 1             | 55                  | ~25.0km    | 426               | 
    | REPS        | | 2017-05-23 | today | 1,2,..., 72                | 2/day  | 21            | 52                  | ~15.0km    | 1638              |
@@ -47,7 +47,7 @@ The details of the archived products are given in the table below. Please be awa
    | RDRS        | | 2010-01-01 | 2014-12-31 | 1,2,..., 24           | 1/day  | 1             | 12                  | ~15.0km    | 5               | 
    | HRDPS       | | 2017-05-22 | today | 1,2,..., 48                | 4/day  | 1             | 50                  | ~2.5km     | 840               |
    | CaLDAS      | | 2017-05-22 | today | N/A                        | 8/day  | 25            | 14                  | ~2.5km     | 281               | 
-   | CaPA_coarse | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_rdpa.pdf" download="technote_capa_rdpa.pdf">docu</a> | 2012-09-17 | today | N/A                        | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
-   | CaPA_fine_exp | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="technote_capa_hrdpa.pdf">docu</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
-   | CaPA_fine     | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="h">docu</a>  | 2018-03-03 | today | N/A                    | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
+   | CaPA_coarse | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_rdpa.pdf" download="technote_capa_rdpa.pdf">pdf</a> | 2012-09-17 | today | N/A                        | 4/day  | 1             | 2                   | ~10.0km    | 1                 |
+   | CaPA_fine_exp | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="technote_capa_hrdpa.pdf">pdf</a> | 2016-06-01 | 2018-03-02 | N/A               | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
+   | CaPA_fine     | <a href="https://github.com/kckornelsen/CaSPAr_Public/wiki/literature/technote_capa_hrdpa.pdf" download="h">pdf</a>  | 2018-03-03 | today | N/A                    | 4/day  | 1             | 2                   | ~2.5km     | 2                 | 
    
