@@ -527,7 +527,7 @@ ncin <- nc_open("NetCDF_R.nc")   # open file
 ncid                             # view header (no data!)
 ```
 the command return back the general attributes plus the general information on the variables.
-```
+```R
 File NetCDF_R.nc (NC_FORMAT_NETCDF4):
 
      4 variables (excluding dimension variables):
@@ -569,7 +569,7 @@ To access the attributes of a variable we can use:
 ncatt_get(ncin,"lat")
 ```
 which returns:
-```
+```R
 $long_name
 [1] "latitude"
 
@@ -585,7 +585,7 @@ lat = ncvar_get(ncin,"lat")
 lat
 ```
 which returns
-```
+```R
      [,1] [,2]
 [1,]   50   49
 [2,]   50   49
