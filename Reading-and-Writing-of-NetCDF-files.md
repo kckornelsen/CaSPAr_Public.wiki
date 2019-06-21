@@ -503,7 +503,7 @@ which returns
 [[50. 50. 50. 50.]
  [49. 49. 49. 49.]]
 ```
-As the NetCDF format allows the user to read a particular part of the NetCDF file without reading the entire variable and similar to the above mentioned example for Matlab, here we read the vairbale `pre` for the `lat=50.0` and `lon=-108.0` for all the time steps. Firstly, we should find the location of the desired `lat` and `lon`. This location in Matlab is `[0 2]`. Please notice that the indexing for Python start from 0 on contrary to Matlab which starts from 1. To read the variable then we can use the `ncread`:
+As the NetCDF format allows the user to read a particular part of the NetCDF file without reading the entire variable and similar to the above mentioned example for Matlab, here we read the vairbale `pre` for the `lat=50.0` and `lon=-108.0` for all the time steps. Firstly, we should find the location of the desired `lat` and `lon`. This location in Python is `[0 2]`. Please notice that the indexing for Python start from `0` on contrary to Matlab which starts from `1`. To read the variable then we can use the `ncid.variables[]`:
 ```python
 pre_lat_lon = ncid.variables['pre'][:, 0, 2]
 print(pre_lat_lon)
@@ -512,7 +512,7 @@ which returns:
 ```
 [2. 0. 4.]
 ```
-`[:, 0, 2]` `:` indicated that we need to read the entire time steps. 0 is the index for the `lat` and 2 is the index of the `lon`
+The colon `:` in the first dimension of `[:, 0, 2]` indicates that we want to read the entire time steps. `0` is the index for the `lat` and `2` is the index of the `lon`.
 
 
 
@@ -522,57 +522,86 @@ which returns:
 ## Read variables
 To read a NetCDF file in R we can use the following commands (we make sure that the necessary packages are loaded):
 ```R
-library(ncdf4)            # to work with netCDFs
-ncid = nc4.Dataset('NetCDF_Python.nc', 'r')
-print(ncid)
+library(ncdf4)                   # to work with netCDFs
+ncin <- nc_open("NetCDF_R.nc")   # open file
+ncid                             # view header (no data!)
 ```
 the command return back the general attributes plus the general information on the variables.
 ```
-<class 'netCDF4._netCDF4.Dataset'>
-root group (NETCDF4 data model, file format HDF5):
-    Conventions: CF-1.6
-    License: The data were written by me. They are under GPL.
-    history: Created Wed Oct 24 13:21:50 2018
-    source: Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).
-    dimensions(sizes): nlon(2), nlat(4), time(3)
-    variables(dimensions): int32 time(time), float64 lat(nlon,nlat), float64 lon(nlon,nlat), float64 pre(time,nlon,nlat), float64 grid_ID(nlon,nlat)
-    groups: 
+File NetCDF_R.nc (NC_FORMAT_NETCDF4):
+
+     4 variables (excluding dimension variables):
+        double lat[Y,X]   (Chunking: [4,2])  (Compression: shuffle,level 4)
+            long_name: latitude
+            units: degrees_north
+            standard_name: latitude
+        double lon[Y,X]   (Chunking: [4,2])  (Compression: shuffle,level 4)
+            long_name: longitude
+            units: degrees_east
+            standard_name: longitude
+        double pre[Y,X,time]   (Chunking: [4,2,1])  (Compression: shuffle,level 4)
+            long_name: Precipitation
+            units: mm
+            coordinates: lon lat
+        double grid_ID[Y,X]   (Chunking: [4,2])  (Compression: shuffle,level 4)
+            long_name: Grid ID (numbering grid cells from 1 to N)
+            units: 1
+            coordinates: lon lat
+
+     3 dimensions:
+        X  Size:2
+        Y  Size:4
+        time  Size:3   *** is unlimited ***
+            long_name: time
+            units: hours since 2018-01-01 00:00:00
+            calendar: gregorian
+            standard_name: time
+            axis: T
+
+    4 global attributes:
+        Conventions: CF-1.6
+        License: The data were written by me. They are under GPL.
+        history: Created Fri Jun 21 15:10:36 2019
+        source: Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).
 ```
 To access the attributes of a variable we can use:
-```python
-print(ncid.variables['lat'])
+```R
+ncatt_get(ncin,"lat")
 ```
 which returns:
 ```
-<class 'netCDF4._netCDF4.Variable'>
-float64 lat(nlon, nlat)
-    long_name: latitude
-    units: degrees_north
-    standard_name: latitude
-unlimited dimensions: 
-current shape = (2, 4)
-filling on, default _FillValue of 9.969209968386869e+36 used
+$long_name
+[1] "latitude"
+
+$units
+[1] "degrees_north"
+
+$standard_name
+[1] "latitude"
 ```
-To read the variable `lat` we can add a `[:]` to the end of the above mentioned command:
-```python
-lat = ncid.variables['lat'][:]
-print(lat)
+To read the variable `lat` we can use the command:
+```R
+lat = ncvar_get(ncin,"lat")
+lat
 ```
 which returns
 ```
-[[50. 50. 50. 50.]
- [49. 49. 49. 49.]]
+     [,1] [,2]
+[1,]   50   49
+[2,]   50   49
+[3,]   50   49
+[4,]   50   49
 ```
-As the NetCDF format allows the user to read a particular part of the NetCDF file without reading the entire variable and similar to the above mentioned example for Matlab, here we read the vairbale `pre` for the `lat=50.0` and `lon=-108.0` for all the time steps. Firstly, we should find the location of the desired `lat` and `lon`. This location in Matlab is `[0 2]`. Please notice that the indexing for Python start from 0 on contrary to Matlab which starts from 1. To read the variable then we can use the `ncread`:
-```python
-pre_lat_lon = ncid.variables['pre'][:, 0, 2]
-print(pre_lat_lon)
+As the NetCDF format allows the user to read a particular part of the NetCDF file without reading the entire variable and similar to the above mentioned example for Matlab, here we read the variable `pre` for the `lat=50.0` and `lon=-108.0` for all the time steps. Firstly, we should find the location of the desired `lat` and `lon`. This location in Python is `[3,1]`. Please notice that the indexing for R start from 1 on contrary to Python which starts from 0. To read the variable then we can use the `ncvar_get()`:
+```R
+pre_lat_lon = ncvar_get(ncin,"pre")[3, 1, ]
+pre_lat_lon
 ```
 which returns:
+```R
+[1] 2 0 4
 ```
-[2. 0. 4.]
-```
-`[:, 0, 2]` `:` indicated that we need to read the entire time steps. 0 is the index for the `lat` and 2 is the index of the `lon`
+The blank in the third dimension of `[3, 1, ]` indicates that we want to read the entire time steps. `1` is the index for the `lat` and `3` is the index of the `lon`
 
 
 
