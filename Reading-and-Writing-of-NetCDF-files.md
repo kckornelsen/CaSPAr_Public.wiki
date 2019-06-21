@@ -12,6 +12,7 @@ Structure of this article:
 5. [Read NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
 6. [Read NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
 7. [Read NetCDF files in R](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
+8. [Check NetCDF file against CF-Convention](https://github.com/kckornelsen/CaSPAr_Public/wiki/Reading-and-Writing-of-NetCDF-files#check-a-netcdf-file-against-cf-convention)
 
 
 
@@ -633,5 +634,5 @@ which returns:
 ```
 The blank in the third dimension of `[3, 1, ]` indicates that we want to read the entire time steps. `1` is the index for the `lat` and `3` is the index of the `lon`.
 
-# Check a NetCDF file against CF Convention
+# Check NetCDF file against CF-Convention
 To check whether or not a written NetCDF file follows the Climate and Forecasts (CF) Metadata Convention, one can go to this [website](http://puma.nerc.ac.uk/cgi-bin/cf-checker.pl) upload the NetCDF file and check the errors and warnings.
