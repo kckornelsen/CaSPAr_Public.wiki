@@ -3,13 +3,27 @@ This is an introduction to create NetCDF files with Matlab, Octave, and Python. 
 Tools to visualize NetCDF files are, for example, [Panoply](https://www.giss.nasa.gov/tools/panoply/) (all OS), [NcView](http://meteora.ucsd.edu/~pierce/ncview_home_page.html) (only UNIX), [QGIS](https://www.qgis.org/en/site/) (all OS), ArcGIS (only Windows). Possibilities to read, write and perturb NetCDF files are Matlab, Octave, Python, Fortran, C, etc. There are also helpful command line toolboxes that allow to change NetCDF files such as CDO and NCO.
 
 Structure of this article:
-1. [Example](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#example)
-2. [Write NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
-3. [Write NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
-4. [Read NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
-5. [Read NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
-6. [Read NetCDF files in R](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
-7. [Full scripts used for the examples](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#full-scripts-used-for-the-examples)
+1. [Full scripts used for the examples](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#full-scripts-used-for-the-examples)
+2. [Example](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#example)
+3. [Write NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
+4. [Write NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
+5. [Read NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
+6. [Read NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
+7. [Read NetCDF files in R](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
+
+
+
+# Scripts used for examples
+
+All the scripts that will be used for the examples below are available in the [utility scripts](https://github.com/kckornelsen/CaSPAr_Public/tree/master/utility_scripts). The following sections will explain them step-by-step.
+
+* write with:
+  * Matlab ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>)
+  * Python ([link](https://github.com/kckornelsen/CaSPAr_Public/utility_scripts/write_netcdf/write_python.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>)
+* read with:
+  * Matlab ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>)
+  * Python ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>)
+  * R ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_r.R) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">download</a>)
 
 # Example
 
@@ -46,8 +60,11 @@ Here we provide a simple script for writing a NetCDF with above mentioned exampl
 
 The commands are all for Matlab but can be used in Octave as well. In Octave you have to replace all `netcdf.<function>` commands to `netcdf_<function>`. 
 
+The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>. We will now go step-by-step through that script.
+
 ## Getting started
 First, we need to load some modules and initialize the variables in Matlab/Octave. 
+
 ```Matlab
 close all; 
 clear all; 
@@ -203,6 +220,8 @@ netcdf.close(ncid)
 
 # Write NetCDF files in Python
 
+The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>. We will now go step-by-step through that script.
+
 ## Getting started
 Load the needed packages first:
 ```python
@@ -329,6 +348,9 @@ ncid.close()
 ```
 
 # Read NetCDF files in Matlab or Octave
+
+The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>. We will now go step-by-step through that script.
+
 ## Read variables
 To read a NetCDF file in Matlab or Octave, firstly, we should find out the NetCDF variables and their attribute. To do so we can use the command `ncdisp` for the NetCDF file that we created (it can be any NetCDF file):
 ```matlab
@@ -457,6 +479,9 @@ date_all_vec =
 ```
 
 # Read NetCDF files in Python
+
+The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>. We will now go step-by-step through that script.
+
 ## Read variables
 To read a NetCDF file in Python we can use the following commands (we make sure that the necessary packages are loaded):
 ```python
@@ -519,6 +544,9 @@ The colon `:` in the first dimension of `[:, 0, 2]` indicates that we want to re
 
 
 # Read NetCDF files in R
+
+The full script is available as [link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_r.R) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">download</a>. We will now go step-by-step through that script.
+
 ## Read variables
 To read a NetCDF file in R we can use the following commands (we make sure that the necessary packages are loaded):
 ```R
@@ -601,19 +629,4 @@ which returns:
 ```R
 [1] 2 0 4
 ```
-The blank in the third dimension of `[3, 1, ]` indicates that we want to read the entire time steps. `1` is the index for the `lat` and `3` is the index of the `lon`
-
-
-
-
-# Full scripts used for the examples
-
-All the scripts are available in the [utility scripts](https://github.com/kckornelsen/CaSPAr_Public/tree/master/utility_scripts):
-
-* write with:
-  * Matlab ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>)
-  * Python ([link](https://github.com/kckornelsen/CaSPAr_Public/utility_scripts/write_netcdf/write_python.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/write_netcdf/write_python.py" download="write_python.py">download</a>)
-* read with:
-  * Matlab ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_matlab.m) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_matlab.m" download="read_matlab.m">download</a>)
-  * Python ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_python.py) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_python.py" download="read_python.py">download</a>)
-  * R ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/read_netcdf/read_r.R) or <a href="https://raw.githubusercontent.com/kckornelsen/CaSPAr_Public/master/utility_scripts/read_netcdf/read_r.R" download="read_r.R">download</a>)
+The blank in the third dimension of `[3, 1, ]` indicates that we want to read the entire time steps. `1` is the index for the `lat` and `3` is the index of the `lon`.
