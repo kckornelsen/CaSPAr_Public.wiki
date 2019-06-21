@@ -512,7 +512,70 @@ which returns:
 ```
 [2. 0. 4.]
 ```
-`[:, 0, 2]` `:` indicated that we need to read the entire time steps. 0 is the index for the `lat` and 2 is the index of the `lon`.
+`[:, 0, 2]` `:` indicated that we need to read the entire time steps. 0 is the index for the `lat` and 2 is the index of the `lon`
+
+
+
+
+
+# Read NetCDF files in R
+## Read variables
+To read a NetCDF file in R we can use the following commands (we make sure that the necessary packages are loaded):
+```R
+library(ncdf4)            # to work with netCDFs
+ncid = nc4.Dataset('NetCDF_Python.nc', 'r')
+print(ncid)
+```
+the command return back the general attributes plus the general information on the variables.
+```
+<class 'netCDF4._netCDF4.Dataset'>
+root group (NETCDF4 data model, file format HDF5):
+    Conventions: CF-1.6
+    License: The data were written by me. They are under GPL.
+    history: Created Wed Oct 24 13:21:50 2018
+    source: Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).
+    dimensions(sizes): nlon(2), nlat(4), time(3)
+    variables(dimensions): int32 time(time), float64 lat(nlon,nlat), float64 lon(nlon,nlat), float64 pre(time,nlon,nlat), float64 grid_ID(nlon,nlat)
+    groups: 
+```
+To access the attributes of a variable we can use:
+```python
+print(ncid.variables['lat'])
+```
+which returns:
+```
+<class 'netCDF4._netCDF4.Variable'>
+float64 lat(nlon, nlat)
+    long_name: latitude
+    units: degrees_north
+    standard_name: latitude
+unlimited dimensions: 
+current shape = (2, 4)
+filling on, default _FillValue of 9.969209968386869e+36 used
+```
+To read the variable `lat` we can add a `[:]` to the end of the above mentioned command:
+```python
+lat = ncid.variables['lat'][:]
+print(lat)
+```
+which returns
+```
+[[50. 50. 50. 50.]
+ [49. 49. 49. 49.]]
+```
+As the NetCDF format allows the user to read a particular part of the NetCDF file without reading the entire variable and similar to the above mentioned example for Matlab, here we read the vairbale `pre` for the `lat=50.0` and `lon=-108.0` for all the time steps. Firstly, we should find the location of the desired `lat` and `lon`. This location in Matlab is `[0 2]`. Please notice that the indexing for Python start from 0 on contrary to Matlab which starts from 1. To read the variable then we can use the `ncread`:
+```python
+pre_lat_lon = ncid.variables['pre'][:, 0, 2]
+print(pre_lat_lon)
+```
+which returns:
+```
+[2. 0. 4.]
+```
+`[:, 0, 2]` `:` indicated that we need to read the entire time steps. 0 is the index for the `lat` and 2 is the index of the `lon`
+
+
+
 
 # Full scripts used for the examples
 ## Matlab
