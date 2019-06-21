@@ -632,3 +632,6 @@ which returns:
 [1] 2 0 4
 ```
 The blank in the third dimension of `[3, 1, ]` indicates that we want to read the entire time steps. `1` is the index for the `lat` and `3` is the index of the `lon`.
+
+# Check a NetCDF file against CF Convention
+To check whether or not a written NetCDF file follows the Climate and Forecasts (CF) Metadata Convention, one can go to this [website](http://puma.nerc.ac.uk/cgi-bin/cf-checker.pl) upload the NetCDF file and check the errors and warnings.
