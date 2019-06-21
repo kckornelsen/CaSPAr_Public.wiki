@@ -2,7 +2,7 @@ This is an introduction to create NetCDF files with Matlab, Octave, and Python. 
 
 Tools to visualize NetCDF files are, for example, [Panoply](https://www.giss.nasa.gov/tools/panoply/) (all OS), [NcView](http://meteora.ucsd.edu/~pierce/ncview_home_page.html) (only UNIX), [QGIS](https://www.qgis.org/en/site/) (all OS), ArcGIS (only Windows). Possibilities to read, write and perturb NetCDF files are Matlab, Octave, Python, Fortran, C, etc. There are also helpful command line toolboxes that allow to change NetCDF files such as CDO and NCO.
 
-For more helpful scripts on NetCDF and shape files also check out the [PROUD](https://github.com/ShervanGharari/PROUD) library developed by Shervan Gharari.
+For more helpful scripts on NetCDF and shape files also check out the [PROUD](https://github.com/ShervanGharari/PROUD) library developed by <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a> (U of Sask).
 
 Structure of this article:
 1. [Scripts used for examples](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#scripts-used-for-examples)
