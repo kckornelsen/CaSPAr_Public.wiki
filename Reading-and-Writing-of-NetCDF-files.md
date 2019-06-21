@@ -611,7 +611,7 @@ The blank in the third dimension of `[3, 1, ]` indicates that we want to read th
 All the scripts are available in the [utility scripts](https://github.com/kckornelsen/CaSPAr_Public/tree/master/utility_scripts):
 
 * write with Matlab ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m) or <a href="https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_matlab.m" download="write_matlab.m">download</a>)
-* write with Python ([link](https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_python.m) or <a href="https://github.com/kckornelsen/CaSPAr_Public/blob/master/utility_scripts/write_netcdf/write_python.m" download="write_python.m">download</a>)
+* write with Python ([link](https://github.com/kckornelsen/CaSPAr_Public/utility_scripts/write_netcdf/write_python.m) or <a href="https://github.com/kckornelsen/CaSPAr_Public/utility_scripts/write_netcdf/write_python.m" download="write_python.m">download</a>)
 * read with Matlab (link or download)
 * read with Python (link or download)
 * read with R (link or download)
