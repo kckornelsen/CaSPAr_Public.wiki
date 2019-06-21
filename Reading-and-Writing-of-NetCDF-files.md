@@ -407,7 +407,7 @@ The NetCDF format allows the user to read a particular part of the NetCDF file w
 ```matlab
 pre_lat_lon = ncread('NetCDF_Matlab.nc','pre',[1 3 1],[1 1 3]);
 ```
-in which `[1 1 1]` is the index where `ncread` start reading and `[1 1 3]` is the steps of the reading meaning that the the function will read one step in `lat` (the same `lat`), one `lon` (the same `lon`) and three steps in `time`. This result in:
+in which `[1 3 1]` is the index where `ncread` start reading and `[1 1 3]` is the steps of the reading meaning that the the function will read one step in `lat` (the same `lat`), one `lon` (the same `lon`) and three steps in `time`. This result in:
 ```
 pre_lat_lon(:,:,1) =
 
