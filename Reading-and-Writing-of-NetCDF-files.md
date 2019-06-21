@@ -188,11 +188,11 @@ pre_varid     = netcdf.defVar(ncid,'pre',    'NC_DOUBLE',[dimid_X dimid_Y dimid_
 grid_ID_varid = netcdf.defVar(ncid,'grid_ID','NC_DOUBLE',[dimid_X dimid_Y]);
 
 % Attributes
-netcdf.putAtt(ncid,pre_varid,'long_name',  'Precipitation');
+netcdf.putAtt(ncid,pre_varid,      'long_name',  'Precipitation');
 netcdf.putAtt(ncid,grid_ID_varid,  'long_name',  'Grid ID (numbering grid cells from 1 to N)');
-netcdf.putAtt(ncid,pre_varid,'units',      'mm');
+netcdf.putAtt(ncid,pre_varid,      'units',      'mm');
 netcdf.putAtt(ncid,grid_ID_varid,  'units',      '1');
-netcdf.putAtt(ncid,pre_varid,'coordinates','lon lat');
+netcdf.putAtt(ncid,pre_varid,      'coordinates','lon lat');
 netcdf.putAtt(ncid,grid_ID_varid,  'coordinates','lon lat');
 
 % Write data
