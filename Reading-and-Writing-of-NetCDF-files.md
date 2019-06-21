@@ -8,7 +8,7 @@ Structure of this article:
 3. [Write NetCDF files in Python](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
 4. [Read NetCDF files in Matlab or Octave](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
 5. [Read NetCDF files in Python](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
-5. [Scripts of the examples](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#scripts-of-the-examples)
+5. [Full scripts used for the examples](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#full-scripts-used-for-the-examples)
 
 # Example
 
@@ -513,10 +513,7 @@ which returns:
 ```
 `[:, 0, 2]` `:` indicated that we need to read the entire time steps. 0 is the index for the `lat` and 2 is the index of the `lon`.
 
-## Read time
-
-
-# Scripts of the examples
+# Full scripts used for the examples
 ## Matlab
 ```
 %% defining the variables 
@@ -609,11 +606,6 @@ netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'history',    ['Created ',dat
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'source',     'Written by test script of PROUD library (https://github.com/SaskVIC/PROUD).');
 netcdf.endDef(ncid);
 netcdf.close(ncid)
-```
-
-## Octave
-```
-
 ```
 
 ## Python
