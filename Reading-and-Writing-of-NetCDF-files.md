@@ -12,7 +12,7 @@ Structure of this article:
 5. [Read NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
 6. [Read NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
 7. [Read NetCDF files in R](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-R)
-8. [Check NetCDF file against CF-Convention](https://github.com/kckornelsen/CaSPAr_Public/wiki/Reading-and-Writing-of-NetCDF-files#check-a-netcdf-file-against-cf-convention)
+8. [Check NetCDF file against CF-Convention](https://github.com/kckornelsen/CaSPAr_Public/wiki/Reading-and-Writing-of-NetCDF-files#check-netcdf-file-against-cf-convention)
 
 
 
