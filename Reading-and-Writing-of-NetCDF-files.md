@@ -3,12 +3,12 @@ This is an introduction to create NetCDF files with Matlab, Octave, and Python. 
 Tools to visualize NetCDF files are, for example, [Panoply](https://www.giss.nasa.gov/tools/panoply/) (all OS), [NcView](http://meteora.ucsd.edu/~pierce/ncview_home_page.html) (only UNIX), [QGIS](https://www.qgis.org/en/site/) (all OS), ArcGIS (only Windows). Possibilities to read, write and perturb NetCDF files are Matlab, Octave, Python, Fortran, C, etc. There are also helpful command line toolboxes that allow to change NetCDF files such as CDO and NCO.
 
 Structure of this article:
-1. [Example](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#example)
-2. [Write NetCDF files in Matlab or Octave](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
-3. [Write NetCDF files in Python](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
-4. [Read NetCDF files in Matlab or Octave](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
-5. [Read NetCDF files in Python](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
-5. [Full scripts used for the examples](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#full-scripts-used-for-the-examples)
+1. [Example](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#example)
+2. [Write NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-matlab-or-octave)
+3. [Write NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#write-netcdf-files-in-python)
+4. [Read NetCDF files in Matlab or Octave](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-matlab-or-octave)
+5. [Read NetCDF files in Python](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#read-netcdf-files-in-python)
+5. [Full scripts used for the examples](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#full-scripts-used-for-the-examples)
 
 # Example
 
@@ -190,7 +190,7 @@ netcdf.reDef(ncid);
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'Conventions','CF-1.6');
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'License',    'The data were written by me. They are under GPL.');
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'history',    ['Created ',datestr(datetime('now'))]);
-netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'source',     'Written by test script of PROUD library (https://github.com/SaskVIC/PROUD).');
+netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'source',     'Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).');
 netcdf.endDef(ncid);
 ```
 
@@ -248,7 +248,7 @@ dimid_T = ncid.createDimension('time',None)
 ```
 
 ## Create time variable and its attributes
-Some details on time variables in NetCDF is given in the [Matlab section](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes).
+Some details on time variables in NetCDF is given in the [Matlab section](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes).
 
 The code for setting the time variable in Python is:
 ```python
@@ -267,7 +267,7 @@ time_varid[:] = T_data
 ```
 
 ## Create spatial variables and their attributes
-Details on the spatial variables can be found in the [Matlab section](https://github.com/SaskVIC/PROUD/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes). Just be aware that changes in the setup below (even changing lower to upper case) might lead to the situation that your NetCDF files are not supported by other applications anymore.
+Details on the spatial variables can be found in the [Matlab section](https://github.com/kckornelsen/CaSPAR_Public/wiki/Reading-and-writing-of-NetCDF-files#create-time-variable-and-its-attributes). Just be aware that changes in the setup below (even changing lower to upper case) might lead to the situation that your NetCDF files are not supported by other applications anymore.
 
 ```python
 # Variables
@@ -319,7 +319,7 @@ Finally we set some global attributes for the NetCDF file.
 ncid.Conventions = 'CF-1.6'
 ncid.License     = 'The data were written by me. They are under GPL.'
 ncid.history     = 'Created ' + time.ctime(time.time())
-ncid.source      = 'Written by test script of PROUD library (https://github.com/SaskVIC/PROUD).'
+ncid.source      = 'Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).'
 ```
 
 ## Close NetCDF file
@@ -341,7 +341,7 @@ Global Attributes:
            Conventions = 'CF-1.6'
            License     = 'The data were written by me. They are under GPL.'
            history     = 'Created 24-Oct-2018 10:09:06'
-           source      = 'Written by test script of PROUD library (https://github.com/SaskVIC/PROUD).'
+           source      = 'Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).'
 Dimensions:
            nlon = 2
            nlat = 4
@@ -472,7 +472,7 @@ root group (NETCDF4 data model, file format HDF5):
     Conventions: CF-1.6
     License: The data were written by me. They are under GPL.
     history: Created Wed Oct 24 13:21:50 2018
-    source: Written by test script of PROUD library (https://github.com/SaskVIC/PROUD).
+    source: Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).
     dimensions(sizes): nlon(2), nlat(4), time(3)
     variables(dimensions): int32 time(time), float64 lat(nlon,nlat), float64 lon(nlon,nlat), float64 pre(time,nlon,nlat), float64 grid_ID(nlon,nlat)
     groups: 
@@ -603,7 +603,7 @@ netcdf.reDef(ncid);
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'Conventions','CF-1.6');
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'License',    'The data were written by me. They are under GPL.');
 netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'history',    ['Created ',datestr(datetime('now'))]);
-netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'source',     'Written by test script of PROUD library (https://github.com/SaskVIC/PROUD).');
+netcdf.putAtt(ncid,netcdf.getConstant('NC_GLOBAL'),'source',     'Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).');
 netcdf.endDef(ncid);
 netcdf.close(ncid)
 ```
@@ -685,7 +685,7 @@ grid_ID_varid[:] = grid_ID
 ncid.Conventions = 'CF-1.6'
 ncid.License     = 'The data were written by me. They are under GPL.'
 ncid.history     = 'Created ' + time.ctime(time.time())
-ncid.source      = 'Written by test script of PROUD library (https://github.com/SaskVIC/PROUD).'
+ncid.source      = 'Written by CaSPAr test script (https://github.com/kckornelsen/CaSPAR_Public).'
 
 ncid.close()
 ```
